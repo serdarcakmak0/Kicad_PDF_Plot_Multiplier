@@ -1,0 +1,29 @@
+# Qt Creator & Virtual Environments
+.qtcreator/
+venv/
+.venv/
+env/
+ENV/
+
+# PyInstaller & Build Outputs
+build/
+dist/
+*.spec
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Qt Creator / IDE User Files
+*.user
+*.user.*
+*.pro.user*
+.vscode/
+.idea/
+
+# OS Metadata
+Thumbs.db
+Desktop.ini
+.DS_Store

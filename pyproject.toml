@@ -1,0 +1,5 @@
+[project]
+name = "PCB PDF Multiplier"
+
+[tool.pyside6-project]
+files = ["mainwindow.py", "pcb_engine.py", "preview_widget.py", "lava_background.py", "cyber_theme.py", "i18n.py", "ui_form.py", "form.ui", "app_icon.ico", "app_icon.png"]
